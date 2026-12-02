@@ -1,0 +1,8 @@
+streamlit>=1.36
+ollama>=0.4
+pydantic>=2.6
+pandas>=2.0
+rapidfuzz>=3.0
+Pillow>=10.0
+pytest>=8.0
+google-genai>=1.0

@@ -1,0 +1,919 @@
+food,aliases,piece_g,kcal,protein,carbs,fat,source
+roti,chapati|chapatti|chapathi|phulka|fulka,40.0,264.0,8.7,50.0,3.7,curated
+paratha,parantha|parotta|plain paratha,80.0,326.0,6.4,45.0,13.0,curated
+aloo paratha,aloo parantha|potato paratha,110.0,260.0,5.5,36.0,10.5,curated
+naan,nan|butter naan,90.0,290.0,9.0,50.0,5.5,curated
+puri,poori,25.0,330.0,6.0,40.0,17.0,curated
+bread,white bread|bread slice|toast,25.0,265.0,9.0,49.0,3.2,curated
+white rice,rice|chawal|steamed rice|plain rice|boiled rice,,130.0,2.7,28.2,0.3,curated
+brown rice,,,112.0,2.6,23.5,0.9,curated
+jeera rice,cumin rice,,160.0,3.0,28.0,4.0,curated
+veg pulao,pulao|pulav|veg biryani,,150.0,3.5,25.0,4.0,curated
+chicken biryani,biryani|chicken biriyani,,180.0,9.0,22.0,6.0,curated
+khichdi,khichri|khichuri,,120.0,4.5,20.0,2.5,curated
+dal,daal|dal tadka|dal fry|toor dal|arhar dal|lentils|lentil curry,,116.0,6.8,16.0,3.0,curated
+moong dal,moong daal|mung dal,,105.0,7.0,15.0,2.0,curated
+rajma,rajma masala|rajma curry|kidney beans,,140.0,6.5,18.0,4.5,curated
+chole,chana masala|chhole|chickpea curry|chana,,160.0,7.0,20.0,6.0,curated
+sambar,sambhar,,70.0,3.2,9.5,2.2,curated
+rasam,saaru,,35.0,1.2,5.0,1.2,curated
+paneer,cottage cheese|paneer cubes,,265.0,18.3,1.2,20.8,curated
+paneer curry,paneer butter masala|palak paneer|shahi paneer|matar paneer|kadai paneer|paneer masala,,200.0,8.0,8.0,15.0,curated
+chicken curry,chicken masala|murgh curry|chicken gravy,,150.0,14.0,4.0,9.0,curated
+butter chicken,murgh makhani|chicken makhani,,210.0,13.0,6.0,15.0,curated
+grilled chicken,chicken breast|tandoori chicken|chicken tikka,,165.0,31.0,0.0,3.6,curated
+fish curry,machli curry|machher jhol|fish gravy,,130.0,13.0,4.0,7.0,curated
+egg,boiled egg|anda|eggs|ande|hard boiled egg,50.0,155.0,13.0,1.1,11.0,curated
+omelette,omelet|egg omelette|masala omelette,60.0,180.0,12.0,2.0,14.0,curated
+egg bhurji,scrambled eggs|anda bhurji|scrambled egg,,190.0,12.0,3.0,14.0,curated
+curd,dahi|yogurt|yoghurt|plain curd,,60.0,3.1,4.7,3.3,curated
+buttermilk,chaas|chhaas|chaach|mattha|majjige,,25.0,1.5,2.5,1.0,curated
+lassi,sweet lassi,,95.0,3.0,15.0,2.5,curated
+milk,doodh|toned milk|cow milk,,62.0,3.2,4.8,3.4,curated
+tea,chai|masala chai|milk tea|chai tea,,45.0,1.5,6.5,1.5,curated
+coffee,filter coffee|milk coffee|cold coffee,,50.0,1.8,6.5,1.8,curated
+idli,idly|idlis,40.0,135.0,4.3,28.0,0.4,curated
+dosa,plain dosa|dosai,90.0,165.0,3.9,28.0,4.0,curated
+masala dosa,,150.0,190.0,4.0,28.0,7.0,curated
+uttapam,uthappam|uttappa,120.0,170.0,4.5,27.0,5.0,curated
+poha,pohe|aval|flattened rice,,130.0,2.5,24.0,3.0,curated
+upma,uppuma|rava upma|sooji upma,,140.0,3.5,20.0,5.0,curated
+dhokla,khaman|khaman dhokla,30.0,160.0,6.0,25.0,4.0,curated
+samosa,aloo samosa,60.0,308.0,5.0,32.0,18.0,curated
+aloo sabzi,aloo|potato curry|aloo ki sabzi|aloo bhaji|potato sabji|aloo sabji,,110.0,2.0,14.0,5.5,curated
+mixed veg,mix veg|mixed vegetables|sabzi|sabji|veg curry|vegetable curry,,90.0,2.5,9.0,5.0,curated
+bhindi,bhindi fry|bhindi masala|okra|lady finger,,110.0,2.5,9.0,7.0,curated
+palak,spinach|saag|palak sabzi,,70.0,3.0,6.0,4.0,curated
+salad,green salad|kachumber|cucumber salad|veg salad,,20.0,1.0,4.0,0.2,curated
+banana,kela,100.0,89.0,1.1,23.0,0.3,curated
+apple,seb,150.0,52.0,0.3,14.0,0.2,curated
+mango,aam,200.0,60.0,0.8,15.0,0.4,curated
+orange,santra|narangi,130.0,47.0,0.9,12.0,0.1,curated
+papaya,papita,,32.0,0.6,7.2,0.1,curated
+grapes,angoor,,69.0,0.7,18.0,0.2,curated
+peanuts,moongfali|groundnuts|moongphali,,567.0,25.0,16.0,49.0,curated
+almonds,badam,1.2,579.0,21.0,22.0,50.0,curated
+ghee,clarified butter|desi ghee,,900.0,0.0,0.0,100.0,curated
+sugar,cheeni|shakkar,,400.0,0.0,100.0,0.0,curated
+onion,pyaz|pyaaz|onions|sliced onion,80.0,40.0,1.1,9.3,0.1,curated
+green chilli,hari mirch|green chilies|green chillies|green chili|mirchi,5.0,40.0,2.0,9.0,0.2,curated
+lemon,lime|nimbu|lemon wedge|lime wedge,50.0,29.0,1.1,9.3,0.3,curated
+pickle,achaar|achar|mango pickle|aam ka achaar|pickles,,200.0,2.0,10.0,17.0,curated
+aloo tikki,potato tikki|tikki|aloo tikkis,60.0,180.0,3.0,25.0,8.0,curated
+gulab jamun,gulabjamun,40.0,300.0,4.0,50.0,10.0,curated
+vada pav,vadapav|wada pav,150.0,290.0,7.0,40.0,11.0,curated
+kadhi,kadi|punjabi kadhi|kadhi pakora,,90.0,3.0,7.0,5.5,curated
+sprouts,moong sprouts|sprouted moong|sprouts salad,,30.0,3.0,6.0,0.2,curated
+oats porridge,oats|oatmeal|porridge|masala oats,,100.0,4.0,15.0,2.5,curated
+instant noodles,maggi|noodles|maggie,,140.0,3.0,20.0,5.5,curated
+hot tea,garam chai,,16.1,0.4,2.6,0.5,INDB
+instant coffee,,,23.2,0.6,3.7,0.7,INDB
+espreso coffee,,,51.5,1.7,6.6,2.1,INDB
+iced tea,,,10.3,0.0,2.7,0.0,INDB
+raw mango drink,aam panna,,35.9,0.2,9.0,0.0,INDB
+fruit punch,,,36.1,0.1,9.4,0.0,INDB
+lemonade,,,20.8,0.0,5.5,0.0,INDB
+lem-o-gin,,,21.5,0.1,5.6,0.0,INDB
+cumin infused water,jeere ka pani|zeere ka pani,,9.1,0.2,1.9,0.1,INDB
+coco pine cooler,,,32.7,0.6,5.7,1.0,INDB
+summer cooler,,,22.4,0.4,5.4,0.0,INDB
+hot cocoa,,,90.1,3.4,9.2,4.6,INDB
+cold coffee with ice cream,,,67.8,1.6,11.2,2.1,INDB
+banana milkshake,kele milkshake,,65.3,1.8,9.1,2.4,INDB
+mango milkshake,aam milkshake,,56.9,1.7,7.2,2.3,INDB
+pineapple milkshake,ananas milkshake,,55.7,1.7,7.6,2.2,INDB
+orange milkshake,narangi milkshake,,57.4,1.9,7.1,2.5,INDB
+egg nog,,,97.1,4.8,8.1,5.1,INDB
+cheese and chilli sandwich,,56.0,218.1,6.8,27.4,9.8,INDB
+egg sandwich,ande ka sandwich,51.0,286.0,8.7,29.2,15.8,INDB
+cucumber sandwich,kheere ka sandwich,61.0,188.6,4.8,25.8,8.0,INDB
+cheese and pineapple sandwich,cheese aur ananas ka sandwich,56.0,257.7,8.2,29.1,12.8,INDB
+cheese and tomato sandwich,cheese aur tamatar ke sandwich,58.0,243.3,7.9,26.9,12.3,INDB
+chicken sandwich,,58.0,253.3,13.1,25.4,11.7,INDB
+peanut and tomato sandwich,moongfali aur tamatar ka sandwich,61.0,291.4,9.5,28.5,16.1,INDB
+rainbow sandwich,,48.0,272.8,7.7,34.3,12.5,INDB
+club sandwich,,88.0,235.3,7.3,18.5,15.1,INDB
+vegetarian club sandwich,,83.0,198.3,5.5,19.7,11.3,INDB
+pin wheel sandwich,,28.0,311.5,8.8,14.0,24.9,INDB
+carrot apple sandwich,gajar aur seb ka sandwich,97.0,214.1,5.3,29.0,9.1,INDB
+salami sandwich,,74.0,255.6,8.7,21.5,15.5,INDB
+vegetable and mayonnaise sandwich,,68.0,244.3,4.5,23.2,15.4,INDB
+egg and tomato sandwich,ande aur tamatar ka sandwich,60.0,222.1,7.7,25.9,10.5,INDB
+sweet open sandwich,,59.0,244.2,5.0,39.2,8.2,INDB
+mushroom and cheese sandwich,,76.0,227.4,7.8,21.0,13.0,INDB
+cheese and tomato sandwich ),cheese aur tamatar ke sandwich (toasted,76.0,224.6,6.8,21.4,13.0,INDB
+pea potato sandwich,matar aloo ka sandwich,89.0,164.9,4.6,25.2,5.4,INDB
+paneer pea sandwich,paneer matar ka sandwich,89.0,249.6,12.4,24.1,12.0,INDB
+pea keema sandwich,matar aur keema ka sandwich,85.0,171.8,11.1,20.3,5.6,INDB
+classic club sandwich,,224.0,200.8,6.7,18.5,11.6,INDB
+cracked wheat porridge,meetha daliya,,81.6,2.6,8.9,4.1,INDB
+semolina porridge,suji daliya|rava daliya,,100.9,3.8,12.4,4.1,INDB
+oatmeal porridge,,,72.9,2.6,8.8,3.2,INDB
+cornflakes with milk,,,117.3,3.6,14.9,5.1,INDB
+rice flakes,chiwda,,112.4,3.6,15.6,4.0,INDB
+wheat flakes,,,112.4,3.6,15.6,4.0,INDB
+murmura,puffed rice,,113.3,3.6,15.7,4.0,INDB
+puffed wheat,murmure|moori,,113.3,3.6,15.7,4.0,INDB
+fried egg,,58.0,223.7,11.6,0.3,19.6,INDB
+poached egg,,56.0,123.9,12.0,0.4,8.2,INDB
+baked egg,,101.0,218.8,11.9,15.4,12.7,INDB
+plain omelette,plain omlet,143.0,272.4,9.7,0.6,25.7,INDB
+stuffed egg omelette,stuffed egg omlet,262.0,203.5,8.6,2.3,17.8,INDB
+pancake,,42.0,203.4,5.7,20.5,10.8,INDB
+keema pancake,,110.0,176.3,9.0,9.6,11.2,INDB
+vegetable pancake,,117.0,125.2,3.9,12.2,6.6,INDB
+jam and fruit pancake,,66.0,162.0,3.8,20.7,7.0,INDB
+khoa and coconut pancake,,71.0,272.0,7.0,27.3,15.3,INDB
+brown stock,,,21.3,1.9,0.3,1.4,INDB
+vegetable stock,,,17.6,0.3,1.0,1.4,INDB
+chicken stock,,,29.9,3.7,0.4,1.5,INDB
+clear tomato soup,tamatar ka soup,,80.1,4.8,3.5,12.2,INDB
+lentil soup,,,31.2,9.7,3.9,11.7,INDB
+chicken consomme,clear chicken soup,,47.9,11.5,1.2,12.0,INDB
+cream of tomato soup,,,97.8,4.6,3.9,13.1,INDB
+cream of green peas soup,,,127.8,7.1,6.8,14.8,INDB
+cream of spinach soup,,,100.5,5.2,3.4,13.3,INDB
+cream of mixed vegetable soup,,,59.6,6.8,4.9,9.0,INDB
+cream of mushroom soup,,,117.3,6.6,3.7,15.5,INDB
+chicken sweet corn soup,,,28.3,14.5,1.6,12.6,INDB
+minestrone soup,,,42.7,9.3,3.7,11.1,INDB
+egg drop soup,,,26.6,12.9,1.1,13.5,INDB
+french onion soup,,,55.6,11.4,4.3,14.4,INDB
+hot and sour soup,,,31.5,3.1,1.8,1.3,INDB
+talaumein soup,,,35.6,10.1,4.2,12.8,INDB
+cold cucumber soup,thanda kheere ka soup,,48.0,3.0,4.6,2.0,INDB
+cold summer garden soup,,,49.2,8.6,2.6,14.1,INDB
+plain parantha,,56.0,298.3,5.1,30.7,16.9,INDB
+potato parantha,aloo ka parantha|aloo ka paratha,93.0,205.0,3.7,23.9,10.2,INDB
+radish parantha,radish paratha|mooli ka parantha|mooli ka paratha,100.0,183.5,3.3,20.5,9.5,INDB
+cauliflower parantha,cauliflower paratha|phoolgobhi ka parantha|phoolgobhi ka paratha,102.0,178.1,3.7,18.8,9.5,INDB
+dal parantha,dal paratha,77.0,268.2,6.8,30.0,13.1,INDB
+sprouted moong parantha,sprouted moong paratha,77.0,228.6,4.3,24.3,12.4,INDB
+pea parantha,pea paratha|matar ka parantha|matar ka paratha,108.0,190.7,5.6,21.5,8.8,INDB
+keema parantha,keema paratha,100.0,238.1,9.4,18.4,13.9,INDB
+paneer parantha,paneer paratha,85.0,263.0,8.0,24.3,14.6,INDB
+besan and spinach parantha,besan and spinach paratha|besan aur palak ka parantha|besan aur palak ka paratha,82.0,216.5,5.5,21.4,12.1,INDB
+tandoori parantha,tandoori paratha,56.0,295.4,5.1,30.7,16.5,INDB
+plain pulao,,,140.2,2.3,21.8,4.6,INDB
+mixed vegetable pulao,,,113.0,2.7,17.5,3.3,INDB
+mushroom pulao,,,124.3,2.5,19.0,4.0,INDB
+sprouted moong pulao,,,113.0,2.2,17.5,3.6,INDB
+peanut pulao,,,193.3,5.3,21.2,9.5,INDB
+navratan pulao,,,261.7,6.2,37.0,9.5,INDB
+green chickpeas pulao,choliya pulao chane ka pulao|choliya hare chane ka pulao,,173.4,4.9,27.6,4.8,INDB
+mutton biryani,mutton biriyani,,190.8,7.4,22.5,7.7,INDB
+vegetable biryani,vegetable biriyani,,174.6,3.2,18.6,9.5,INDB
+lemon rice,pulihora elumichai sadam chitranna,,176.3,4.3,21.6,7.9,INDB
+sweet rice,meethe chawal,,215.4,2.1,42.6,4.6,INDB
+curd rice,dahi bhaat chawal perugu annam saadam|dahi bhaat chawal perugu daddojanam saadam|dahi bhaat chawal perugu thayir saadam|dahi bhaat  perugu annam saadam|dahi bhaat  perugu daddojanam saadam|dahi bhaat  perugu thayir saadam|dahi dahi chawal perugu annam saadam|dahi dahi chawal perugu daddojanam saadam|dahi dahi chawal perugu thayir saadam|dahi dahi  perugu annam saadam|dahi dahi  perugu daddojanam saadam|dahi dahi  perugu thayir saadam,,195.7,5.8,32.9,4.3,INDB
+tamarind rice,chintapandu pulihora sadam anna|chintapandu pulihora huli anna|chintapandu puliyodharai sadam anna|chintapandu puliyodharai huli anna|chintapandu puli sadam anna|chintapandu puli huli anna,,373.0,7.5,65.1,8.5,INDB
+spanish rice,,,164.2,4.2,31.1,2.2,INDB
+chinese fried rice,,,120.6,4.1,13.4,5.4,INDB
+macroni cheese pie,,,170.6,5.9,21.1,7.5,INDB
+vegetable chowmein,,,129.7,3.1,15.4,6.4,INDB
+chicken chowmein,,,151.3,6.3,13.3,8.2,INDB
+cheese noodle ring,,,133.7,6.2,14.0,6.1,INDB
+penne platter,,,177.4,5.0,20.9,8.7,INDB
+pasta hot pot,,,125.2,5.8,11.6,6.5,INDB
+chicken lasagne,,,187.5,10.5,13.9,10.4,INDB
+fettuccine with spinach sauce,,,129.2,3.1,12.2,7.8,INDB
+semolina dosa,suji dosa|rava dosa,73.0,227.1,7.3,32.8,7.1,INDB
+paneer kaathi roll,,148.0,285.9,6.9,20.1,19.6,INDB
+makki ki roti,,85.0,264.0,3.5,24.2,16.8,INDB
+washed moong dal,dhuli moong ki dal,,50.0,2.7,5.9,1.7,INDB
+washed urad dal,dhuli urad ki dal,,61.3,2.5,5.8,3.0,INDB
+split bengal gram with bottle gourd,channa dal with ghiya|channa dal with lauki,,73.3,2.8,7.1,3.6,INDB
+dry washed urad,,,124.7,6.8,15.7,3.5,INDB
+mixed dal,,,61.9,2.5,5.8,3.1,INDB
+whole moong,moong ki dal,,53.7,2.2,5.2,2.6,INDB
+whole masoor,masoor ki dal,,54.1,2.3,5.4,2.5,INDB
+whole moth,moth ki dal,,55.0,2.0,5.7,2.6,INDB
+whole urad,urad ki dal,,53.8,2.2,5.0,2.6,INDB
+moti mahal dal,urad rajmah mix dal,,103.1,3.9,8.7,5.7,INDB
+black channa curry gram curry,black channa bengal gram curry|kale chane ki curry,,140.7,5.7,14.1,6.6,INDB
+chickpeas curry,safed channa curry,,163.4,6.1,20.0,6.8,INDB
+lobia curry,,,149.0,6.1,17.9,5.6,INDB
+soyabean curry,,,163.3,10.4,6.8,10.2,INDB
+kidney bean curry,rajmah curry,,143.7,6.0,16.4,5.8,INDB
+khatta channa,,,202.6,6.3,21.1,10.6,INDB
+sprouted moong dal chat,,,32.5,1.3,6.0,0.3,INDB
+potato cauliflower,aloo gobhi,,106.2,1.9,6.0,8.1,INDB
+potato capsicum,shimla mirch aloo,,125.5,1.4,8.7,9.3,INDB
+cabbage and peas,pattagobhi aur matar,,63.9,3.2,6.2,2.6,INDB
+carrot and fenugreek leaves,gajar methi,,61.9,2.1,4.2,3.8,INDB
+potato fenugreek,aloo methi,,135.1,2.2,8.5,10.0,INDB
+brinjal bhartha,baingan ka bhartha,,65.1,1.4,4.4,4.5,INDB
+dry potato,sookhe aloo,,103.1,1.6,14.4,4.2,INDB
+beans with coconut,nariyal aur sem beans thoran|nariyal aur phali; beans thoran,,131.6,2.6,4.4,11.4,INDB
+cauliflower with coconut,nariyal ke saath phoolgobhi,,132.1,2.6,4.0,11.6,INDB
+carrot and cabbage with coconut,nariyal ke saath pattagobhi aur gajar,,106.6,1.8,5.0,8.6,INDB
+raw turnip with coconut,,,132.1,1.8,5.8,11.5,INDB
+raw papaya with coconut,papaya thoran,,132.8,1.5,5.6,11.4,INDB
+stuffed okra,bharwa bhindi,,94.3,2.1,3.9,7.7,INDB
+stuffed round gourd,bharwa tinde,,72.8,1.1,4.0,5.7,INDB
+stuffed capsicum,bharwa shimla mirch,,90.9,1.3,8.3,5.7,INDB
+stuffed brinjal,bharwa baingan,,93.0,1.5,4.0,7.7,INDB
+stuffed tomatoes,bharwa tamatar,,93.3,3.3,6.2,6.1,INDB
+pea potato curry,aloo matar,,100.9,3.5,9.7,5.1,INDB
+pea paneer curry,,,134.8,6.6,9.3,7.8,INDB
+pea mushroom curry,matar mushroom,,93.3,3.9,7.4,5.2,INDB
+pea curry,matar ki sabzi,,103.0,4.5,9.2,5.1,INDB
+pea vadi curry,,,101.9,4.6,8.9,5.1,INDB
+lotus stem curry,kamal kakdi curry,,110.3,1.5,9.2,7.3,INDB
+gravy for kofta,,,125.6,1.7,6.3,10.3,INDB
+baked vegetables,,,89.0,3.7,8.4,4.4,INDB
+cauliflower musallam,phoolgobhi musallam,,58.8,1.9,4.5,3.5,INDB
+baked vegetables with spinach,,,77.8,3.2,6.9,4.0,INDB
+baked potato with skin,,,135.8,3.4,11.1,8.5,INDB
+shepherd's pie,,,135.6,5.0,12.0,7.3,INDB
+baked brinjal in tomato sauce,,,38.6,1.6,4.1,1.6,INDB
+spinach paneer,,,77.7,4.0,4.4,4.8,INDB
+sarson ka saag,,,87.8,3.0,5.3,5.9,INDB
+avial,,,124.6,2.5,8.5,8.9,INDB
+al yakhani,,,147.5,2.9,4.6,13.1,INDB
+paneer in butter sauce,,,145.6,7.0,9.7,8.8,INDB
+methi malai paneer,,,195.0,7.3,8.2,14.8,INDB
+kadhai paneer,,,108.0,4.3,7.3,6.8,INDB
+roghan josh,,,139.6,9.6,4.9,9.0,INDB
+spinach mutton,palak mutton,,80.3,5.7,3.4,4.7,INDB
+pea keema curry,matar keema ki sabzi,,133.0,8.4,6.2,8.1,INDB
+keema kofta curry,,41.0,154.5,9.8,5.6,10.4,INDB
+kashmiri mutton koftas,gushtaba,,97.4,6.3,3.0,6.8,INDB
+mutton yakhni,,,104.1,8.3,0.8,7.7,INDB
+chicken yakhni,,,99.0,10.7,0.8,6.1,INDB
+mutton do piaza,,,183.3,9.4,4.1,14.4,INDB
+chilli chicken,,,198.8,9.6,2.9,16.6,INDB
+fried chicken with tomato sauce,fried chicken tamatar ki chutney kay saath,124.0,125.0,11.5,2.5,7.6,INDB
+baked fish with cheese sauce,,,114.0,8.6,4.1,7.0,INDB
+fish tikka,,35.0,117.3,16.0,3.9,4.1,INDB
+tandoori fish,,234.0,96.0,11.2,2.4,4.6,INDB
+paneer apple and pineapple salad,,,95.1,3.9,8.3,5.1,INDB
+russian salad,,,114.8,4.3,6.5,7.8,INDB
+pasta salad,,,190.4,4.2,12.7,13.9,INDB
+deviled egg,,160.0,98.6,5.0,2.2,7.7,INDB
+hawain salad,,,175.2,4.3,14.4,11.4,INDB
+mixed pulse and vegetable salad,,,83.1,4.7,14.0,0.8,INDB
+sprouted moong salad,,,37.8,2.3,5.5,0.7,INDB
+tossed salad,,,63.0,1.0,5.0,4.2,INDB
+mixed vegetable salad with curd sauce,,,60.3,4.2,7.0,1.5,INDB
+potato salad,aloo ka salaad,,89.9,1.4,11.2,4.4,INDB
+waldroff salad,,,141.8,1.5,11.0,10.1,INDB
+coleslaw,,,76.7,1.2,5.6,5.3,INDB
+fruit salad,phalon ka salaad,,78.1,0.9,16.0,1.2,INDB
+tomato onion raita,tamatar aur pyaaz ka raita,,59.0,3.7,7.1,1.8,INDB
+peanut raita,mungfali ka raita,,150.4,8.6,9.3,9.0,INDB
+sprouted moong raita,,,60.9,4.6,6.1,2.2,INDB
+bottle gourd raita,ghiya ka raita|lauki ka raita,,56.3,4.0,5.8,2.1,INDB
+cucumber raita,kheere ka raita,,59.1,4.0,6.3,2.1,INDB
+carrot and spinach raita,gajar aur palak ka raita,,56.8,4.0,5.8,2.0,INDB
+mint raita,pudinay ka raita,,77.6,5.6,7.6,3.0,INDB
+potato raita,aloo ka raita,,75.4,4.2,10.2,2.0,INDB
+sweet raita,meetha raita,,99.2,3.2,17.9,1.8,INDB
+saunth chutney with tamarind,saunth chutney with imli|sonth chutney with tamarind|sonth chutney with imli,,141.5,1.0,33.6,0.2,INDB
+rice kheer,chawal ki kheer,,75.0,2.3,10.0,3.0,INDB
+makhana kheer,,,107.8,3.3,12.9,5.0,INDB
+vermicelli kheer,semiya ki kheer|seviyan ki kheer,,120.1,3.4,15.9,5.0,INDB
+semolina kheer,suji kheer|rava kheer,,113.2,3.4,15.9,4.2,INDB
+paneer kheer,,,105.3,4.5,10.0,5.4,INDB
+cabbage kheer,pattagobhi ki kheer,,83.5,2.9,9.7,3.8,INDB
+carrot kheer,gajar ki kheer,,85.3,2.8,10.1,3.9,INDB
+cauliflower kheer,phoolgobhi ki kheer,,82.0,3.0,8.8,4.0,INDB
+moong dal kheer,,,77.2,3.0,9.9,3.0,INDB
+phirni,,,116.1,3.5,16.1,4.3,INDB
+semolina halwa,suji ka halwa,,225.6,2.2,24.7,13.4,INDB
+shahi suji halwa,,,382.3,3.5,44.4,21.7,INDB
+carrot halwa,gajar ka halwa,,172.6,3.1,18.5,9.7,INDB
+egg halwa,ande ka halwa,,299.7,7.9,39.6,13.4,INDB
+potato halwa,aloo ka halwa,,151.7,1.5,29.2,3.5,INDB
+pumpkin halwa,kaddu ka halwa,,190.3,1.3,27.6,8.8,INDB
+moong dal halwa,,,349.8,8.4,40.2,17.7,INDB
+caramel custard,,,121.6,5.0,15.0,4.9,INDB
+baked custard,,,106.5,5.4,9.5,5.3,INDB
+soft custard,,,109.2,5.0,11.2,5.1,INDB
+chocolate ice cream,,,177.7,4.5,15.4,11.2,INDB
+mango ice cream,,,125.7,3.4,11.1,7.6,INDB
+fruit ice cream,phalon ka ice cream,,171.5,4.4,16.1,10.4,INDB
+caramel ice cream,,,173.5,4.3,14.8,11.2,INDB
+lemon souffle,,,168.5,6.9,13.4,10.0,INDB
+orange souffle,,,168.3,6.8,14.2,9.7,INDB
+vanilla souffle,,,187.9,7.7,14.8,11.2,INDB
+chocolate souffle,,,189.3,7.9,14.7,11.4,INDB
+pineapple souffle,,,196.1,8.1,15.5,11.7,INDB
+apple mousse,,,106.9,4.2,12.8,4.3,INDB
+rich chocolate mousse,,,188.3,8.0,10.8,12.2,INDB
+mango mousse,,,125.0,3.2,9.1,8.5,INDB
+orange and pineapple cream,,,101.2,1.4,12.0,5.4,INDB
+charlotte rousse,,,188.3,4.0,34.1,4.8,INDB
+triffle pudding,,,117.0,2.9,18.2,3.9,INDB
+snow flakes pudding,,,95.2,4.7,8.1,5.0,INDB
+kulfi,,,98.4,3.2,11.3,4.7,INDB
+steamed orange pudding,,107.0,278.0,2.3,41.5,12.0,INDB
+meringue and rice pudding,,,112.9,4.8,14.6,4.1,INDB
+cheese pudding,,121.0,285.0,11.3,19.3,18.4,INDB
+chocolate pudding,,166.0,212.0,3.5,29.6,9.5,INDB
+bread and butter pudding,,,167.9,5.6,19.6,7.9,INDB
+queen of pudding,,326.0,132.9,5.5,16.3,5.4,INDB
+pineapple upside down pudding,,134.0,257.7,3.1,35.7,11.9,INDB
+date and nut pie,,,322.4,3.9,46.9,13.3,INDB
+stewed apple with custard,,283.0,92.9,1.3,18.4,1.8,INDB
+apple snowballs,,260.0,101.5,0.9,24.6,0.3,INDB
+hot orange souffle,,,180.0,6.9,18.8,8.9,INDB
+hot chocolate souffle,,,226.1,6.7,26.2,11.1,INDB
+hot vanilla souffle,,,192.9,6.9,21.8,9.1,INDB
+plain burfi,burfi,44.0,408.3,9.8,30.9,28.0,INDB
+coconut burfi,nariyal ki burfi,57.0,467.6,8.8,32.2,34.6,INDB
+bottle gourd burfi,ghiya burfi|lauki burfi,72.0,276.0,5.9,24.5,17.7,INDB
+chocolate burfi,,33.0,339.3,13.0,33.2,17.9,INDB
+cashewnut burfi,kaju burfi katli|kaju kaju katli,29.0,421.7,5.5,37.9,28.5,INDB
+gram flour burfi,besan burfi,38.0,421.8,11.2,46.6,22.4,INDB
+semolina ladoo with khoya,suji aur khoye ke ladoo|rava aur khoye ke ladoo,29.0,428.7,6.7,52.9,21.9,INDB
+semolina ladoo with coconut,suji aur nariyal ke ladoo|rava aur nariyal ke ladoo,36.0,464.4,5.7,50.9,27.0,INDB
+gram flour ladoo,besan ladoo,35.0,476.9,8.9,62.6,22.8,INDB
+sesame ladoo,til ke ladoo,28.0,397.0,10.7,43.5,19.6,INDB
+chenna murki,,,252.7,10.5,36.0,8.2,INDB
+milk cake,,287.0,127.4,3.0,9.1,8.9,INDB
+shahi tukre,,,189.8,2.8,41.5,2.5,INDB
+cheese pizza,,131.0,249.5,5.8,30.6,12.4,INDB
+paneer shaslik,paneer tikka,,93.8,5.1,8.0,4.5,INDB
+peanut brittle,moongfali ki chikki,25.0,320.5,6.9,47.5,11.1,INDB
+dry mango chutney,sookhe aam ki chutney,,298.1,2.4,69.2,0.7,INDB
+peanut chutney,mungfali ki chutney,,258.4,11.8,9.9,19.1,INDB
+coconut chutney,nariyal ki chutney,,265.9,3.6,8.3,25.0,INDB
+mint and coriander chutney,pudinay aur dhaniye ki chutney,,102.6,2.8,21.2,0.5,INDB
+custard tart,,72.0,225.6,3.7,28.7,10.7,INDB
+lemon tart,,54.0,303.4,6.1,30.7,17.4,INDB
+jam tart,,36.0,360.7,4.4,46.2,17.4,INDB
+orange cream tart,,72.0,197.2,2.6,27.4,8.7,INDB
+pineapple tart,,77.0,195.4,2.3,28.6,8.2,INDB
+cheese and mushroom tart,,67.0,246.1,5.5,21.4,15.3,INDB
+cottage cheese pie,,,239.0,7.4,20.7,13.8,INDB
+minced meat pie,,,221.6,7.4,18.1,13.0,INDB
+apple cinnamon pie,,177.0,258.7,3.4,33.7,12.2,INDB
+lemon meringue pie,,157.0,224.4,3.9,35.1,8.2,INDB
+chocolate meringue pie,,184.0,214.8,5.0,28.8,9.2,INDB
+cream puffs,,72.0,221.3,4.7,16.0,15.5,INDB
+chocolate eclairs,,,239.4,4.2,26.2,13.5,INDB
+minced meat patties,,130.0,265.7,6.9,15.3,19.6,INDB
+cheese patties,,104.0,324.0,7.4,22.2,22.7,INDB
+hot cheese souffle,,,177.1,9.2,5.4,13.2,INDB
+hot potato souffle,,,125.6,5.5,8.6,7.6,INDB
+hot fish souffle,,,142.9,11.2,3.7,9.2,INDB
+hot spinach souffle,,,104.2,5.4,4.2,7.2,INDB
+plain cream cake,,53.0,353.9,6.2,47.2,16.2,INDB
+apple cake,seb ka cake,68.0,290.1,4.9,39.5,12.9,INDB
+marble cake,,54.0,354.1,6.3,46.9,16.3,INDB
+chocolate cake,,59.0,335.6,6.0,45.1,15.2,INDB
+orange cake,,52.0,357.6,6.1,48.3,16.2,INDB
+fruit loaf,,56.0,324.2,5.4,46.5,13.3,INDB
+banana cake,kele ka cake,66.0,389.5,5.8,40.0,23.3,INDB
+chocolate chiffon cake,,73.0,311.7,5.8,37.9,15.8,INDB
+christmas cake,,104.0,372.9,5.5,48.3,16.9,INDB
+strawberry and vanilla cake with butter icing,,117.0,370.5,3.9,44.3,20.4,INDB
+eggless cake,,61.0,318.1,8.1,46.1,11.8,INDB
+swiss roll,,,251.9,7.3,48.3,3.8,INDB
+pineapple pastry,,91.0,208.2,6.1,29.0,7.9,INDB
+black forest pastry,,93.0,233.5,6.1,34.5,8.5,INDB
+coconut finger,,,274.9,7.1,42.6,8.9,INDB
+pineapple cake,,513.0,195.6,5.0,23.5,9.3,INDB
+chocolate walnut cookies,chocolate aur akhrot ke cookies,26.0,424.8,6.6,47.1,23.6,INDB
+chocolate chip cookies,,22.0,425.3,5.8,58.0,19.4,INDB
+sweet plain biscuit,,14.0,380.8,5.9,50.3,17.7,INDB
+chocolate biscuit,,15.0,379.8,5.9,51.6,17.1,INDB
+coconut biscuit,nariyal ke biscuit,19.0,435.0,5.8,42.9,27.2,INDB
+sweet and salty biscuit,meethay aur namkeen biscuit,11.0,408.0,6.2,45.1,22.4,INDB
+peanut biscuit,,18.0,401.0,8.5,46.7,20.4,INDB
+pin wheel biscuit,,20.0,404.6,5.4,54.6,18.7,INDB
+saffron biscuit,kesar biscuit,11.0,458.6,6.0,59.7,22.0,INDB
+masala biscuit,,16.0,393.6,6.1,45.2,20.8,INDB
+ice box cookies,,14.0,374.2,5.7,56.1,14.4,INDB
+ginger bread man,,30.0,365.0,6.6,60.3,11.0,INDB
+danish cookies,,13.0,475.3,5.3,58.0,24.9,INDB
+short bread cookies,,18.0,443.1,6.0,64.8,18.0,INDB
+coffee biscuit,,17.0,416.6,6.9,46.6,23.0,INDB
+melting moments,,17.0,437.9,5.7,55.8,21.8,INDB
+ginger biscuit,adarak ke biscuit,13.0,417.9,6.0,58.4,18.3,INDB
+split bengal gram sweet rice,channa dal sweet rice,,190.2,4.2,41.1,0.6,INDB
+wheat flour and moong dal burfi,atta aur moong dal ki burfi,26.0,441.1,9.8,60.0,18.4,INDB
+spinach burfi,palak burfi,87.0,121.2,2.7,12.8,6.8,INDB
+sweet split chickpea roti,sweet channa dal roti|sweet channa dal puranpoli,53.0,366.6,9.5,62.7,7.9,INDB
+sprouted moong daliya,,,111.6,2.8,14.8,4.7,INDB
+sprouted moong poha,,,192.6,5.6,26.6,6.9,INDB
+pearl millet ladoo,bajra ladoo,47.0,319.7,9.6,51.0,8.1,INDB
+paushtik ladoo,,35.0,485.9,7.7,60.3,25.0,INDB
+paushtik roti,,43.0,149.3,7.2,26.6,1.5,INDB
+kashmiri tea,kehwa,,24.9,0.2,5.2,0.5,INDB
+steeped hot coffee,,,15.9,0.4,3.0,0.3,INDB
+hot chocolate,,,90.0,3.4,9.0,4.6,INDB
+banana milkshake with ice cream,kele ka milkshake ice cream ke saath,,76.4,2.0,11.2,2.8,INDB
+flavoured milkshake,,,66.8,2.1,8.6,2.8,INDB
+jal jeera,,,30.2,0.4,6.7,0.3,INDB
+gingo,,,48.0,0.1,12.4,0.1,INDB
+mintade,,,40.3,0.0,10.6,0.0,INDB
+canjee,,,6.6,0.2,0.4,0.4,INDB
+cauliflower canjee,phoolgobhi ki canjee,,6.9,0.4,0.3,0.4,INDB
+potato canjee,aloo canjee,,16.3,0.4,2.7,0.4,INDB
+vermicelli porridge,semiya porridge|seviyan porridge,,78.4,2.5,10.6,3.0,INDB
+semolina upma,suji upma,,147.9,3.3,16.3,7.5,INDB
+vermicelli upma,semiya upma|seviyan upma,,149.1,3.1,16.9,7.4,INDB
+rice upma,,,151.3,2.6,18.0,7.5,INDB
+bread upma,,,129.5,2.8,12.6,7.7,INDB
+vegetable upma,,,146.5,4.7,16.5,6.6,INDB
+vegetable poha,,,180.5,4.9,21.5,8.1,INDB
+moong dal stuffed cheela,moong dal stuffed chilla|moong dal ka cheela|moong dal ka chilla,227.0,154.9,7.0,19.4,5.1,INDB
+paneer stuffed cheela,paneer stuffed chilla,212.0,205.2,11.4,19.2,8.9,INDB
+indian style egg bhujia ),anda bhujia (indian style,,102.8,6.1,3.8,7.0,INDB
+french omelette,french omlet,68.0,211.0,10.0,0.4,18.9,INDB
+puffy omelette,puffy omlet,76.0,188.1,8.8,0.1,16.8,INDB
+orange omelette,orange omlet,76.0,194.7,8.9,1.7,16.8,INDB
+cheese and mushroom omelette,cheese and mushroom omlet,128.0,205.6,9.7,1.7,17.8,INDB
+spanish omelette,spanish omlet,152.0,157.4,8.3,5.1,11.4,INDB
+mixed stock,,,25.2,2.1,0.3,1.7,INDB
+meat stock,,,24.5,2.1,0.0,1.8,INDB
+white stock,,,7.0,0.1,0.4,0.6,INDB
+meat consomme,,,29.8,14.9,0.5,13.7,INDB
+consomme au julienne,,,27.8,12.5,1.5,10.7,INDB
+consomme au vermicelli,,,29.9,15.2,1.3,13.0,INDB
+green pea soup,matar ka soup,,39.8,11.1,3.6,12.9,INDB
+spinach soup,palak ka soup,,32.6,10.5,3.0,14.3,INDB
+mixed vegetable soup,,,35.7,8.2,2.9,11.7,INDB
+cheese soup,,,41.1,12.4,1.9,17.1,INDB
+mulligatawny soup,,,54.4,11.3,8.2,13.3,INDB
+cream of carrot soup,,,59.8,8.3,5.7,12.4,INDB
+cream of broccoli soup,,,56.1,9.0,3.7,12.7,INDB
+cream of potato soup,,,60.2,8.1,6.1,12.0,INDB
+almond soup,badam ka soup,,78.7,10.1,3.7,13.8,INDB
+cold cucumber cream soup,,,11.9,0.3,1.8,0.3,INDB
+cold tomato soup,,,16.9,0.1,0.6,1.6,INDB
+chicken stew,,,127.5,7.2,4.4,8.9,INDB
+veg paneer stew,,,145.5,7.0,10.2,8.4,INDB
+onion-green chilli parantha,onion-green chilli paratha|pyaaz aur hari mirch ka parantha|pyaaz aur hari mirch ka paratha,76.0,191.3,4.4,26.4,7.3,INDB
+methi parantha,methi paratha,91.0,148.4,4.3,22.2,4.3,INDB
+pizza,,297.0,146.8,6.8,9.9,8.7,INDB
+bacon and mushroom pancake,,122.0,157.7,6.8,8.5,10.6,INDB
+cheese and tomato pancake,,110.0,147.4,5.1,10.7,9.3,INDB
+minced meat pancake,,134.0,116.0,12.0,8.2,10.5,INDB
+eggplant rice,brinjal rice|vangi bhat,,184.8,5.3,31.7,3.7,INDB
+kashmiri 'tahar',,,98.2,2.0,19.1,1.4,INDB
+cumin pulao,jeera pulao|zeera pulao,,135.2,2.5,23.6,3.2,INDB
+peas pulao,matar pulao,,108.9,3.9,18.4,1.9,INDB
+split bengal gram dal and vegetable pulao,channa dal and vegetable pulao,,116.5,3.6,19.7,2.3,INDB
+black channa pulao bengal gram pulao,black channa  bengal gram pulao|kale chane ka pulao,,125.5,3.4,21.6,2.6,INDB
+mutton pulao,,,130.8,6.5,11.3,10.8,INDB
+chicken pulao,,,108.2,6.1,11.2,8.5,INDB
+mexican rice,,,120.6,4.6,14.2,4.9,INDB
+plain khitchdi,plain khichri|plain khichdi,,57.0,1.7,10.0,1.0,INDB
+instant idli,,35.0,247.3,9.2,43.4,3.6,INDB
+masala dosa mixed vegetable fillings,,277.0,144.5,4.8,23.0,3.3,INDB
+masala dosa paneer fillings,,197.0,243.1,10.3,29.8,8.8,INDB
+appam,,153.0,267.7,3.1,13.3,22.6,INDB
+beans and macaroni,,,136.1,4.6,14.2,7.0,INDB
+spaghetti bolognese,,,97.4,9.4,10.0,9.5,INDB
+meat and macaroni casserole,,,161.5,9.1,16.1,10.2,INDB
+spaghetti with meat balls and tomato sauce,,,158.1,5.6,10.5,10.6,INDB
+spaghetti with paneer balls and tomato sauce,,,158.5,4.0,12.7,10.4,INDB
+lasagne with meat sauce,,,63.4,2.9,5.4,3.4,INDB
+lasagne with vegetables,,,49.2,1.7,5.9,2.2,INDB
+home made egg noodles,,,240.8,6.5,42.9,4.4,INDB
+sour lentils,khatti dal,,34.8,2.2,6.0,0.1,INDB
+urad special dehusked,,,69.4,3.1,8.9,2.2,INDB
+arhar with spinach,arhar dal aur palak,,52.8,2.1,4.8,2.8,INDB
+moong dal with vadi,,,24.1,0.4,1.0,2.0,INDB
+rasam with tamarind,puli rasam chintapandu rasam charu|puli rasam chintapandu rasam saaru|puli rasam chintapandu  charu|puli rasam chintapandu  saaru|puli  chintapandu rasam charu|puli  chintapandu rasam saaru|puli  chintapandu  charu|puli  chintapandu  saaru,,26.7,1.1,3.4,0.9,INDB
+rasam with lemon,nimmakaya rasam charu rasam hannina saaru|nimmakaya rasam charu nimbe hannina saaru|nimmakaya rasam elumichai rasam hannina saaru|nimmakaya rasam elumichai nimbe hannina saaru|nimmakaya nimmakaya charu rasam hannina saaru|nimmakaya nimmakaya charu nimbe hannina saaru|nimmakaya nimmakaya elumichai rasam hannina saaru|nimmakaya nimmakaya elumichai nimbe hannina saaru,,24.4,1.1,2.8,0.9,INDB
+green gram whole with baghar,sabut moong dal with tadka,,63.4,3.2,6.8,2.5,INDB
+urad sabut special,,,79.4,2.3,5.0,5.5,INDB
+kabuli channa curry,,,68.6,2.9,7.6,3.1,INDB
+besan gatte curry,,,189.4,7.8,16.3,10.7,INDB
+dry masala chops,,,135.1,9.1,3.3,9.5,INDB
+mutton korma,,,115.6,7.1,2.5,8.5,INDB
+minced meat ball curry,,,109.8,6.8,2.9,7.8,INDB
+boti kebab,,55.0,132.9,9.2,3.1,9.3,INDB
+mutton seekh kebab,,45.0,133.9,11.3,3.1,8.4,INDB
+indian lamb and egg curry,nargisi kofta,391.0,335.8,3.8,2.1,34.7,INDB
+soya chunks korma,nutrinugget korma,,131.4,3.9,7.7,9.5,INDB
+mushroom matar,,,70.8,2.8,5.3,4.1,INDB
+soya chunks and peas,nutrinugget matar,,82.6,3.0,5.8,5.1,INDB
+spinach mushroom,palak mushroom,,47.6,1.9,3.0,3.0,INDB
+vegetarian nargisi kofta curry,,399.0,332.2,2.3,6.6,32.9,INDB
+roast chicken,,,199.9,20.5,0.1,13.1,INDB
+shahi chicken masala,,,163.7,9.8,4.1,12.0,INDB
+tomato chicken,,,111.7,10.6,2.1,6.7,INDB
+creamy chicken,,,152.9,13.5,3.1,9.6,INDB
+broccoli chicken ala king,,,119.6,8.0,5.3,7.6,INDB
+ginger chicken,,,129.2,8.2,5.6,8.2,INDB
+chicken korma,,,148.0,9.8,5.4,9.7,INDB
+bengal fish curry,bengali machli curry,,109.4,7.3,4.4,7.0,INDB
+fish in coconut milk,nariyal ke doodh ke saath machli,,86.2,8.7,2.7,4.4,INDB
+prawn curry,jhinga curry,,109.5,8.5,3.1,6.9,INDB
+baked stuffed fish,,,122.0,16.1,2.1,5.4,INDB
+fish pie,,,120.9,9.3,7.7,5.8,INDB
+crispy baked fish,,,138.4,11.0,9.6,6.4,INDB
+fish souffle,,,139.7,10.5,5.1,8.5,INDB
+egg curry,anda curry,,117.5,5.4,4.0,8.8,INDB
+vegetable curry with coconut,,,83.1,2.8,7.2,4.7,INDB
+curd with potatoes,dahi aloo,,59.9,1.6,7.1,2.7,INDB
+yam kofta curry,zimikand kofta curry|suran kofta curry,,322.9,0.7,3.7,33.8,INDB
+jackfruit kofta curry,kathal ka kofta curry,,321.1,0.8,3.2,33.8,INDB
+spinach and potato,palak aloo,,57.2,1.6,5.9,2.8,INDB
+mooli bhujia,,,91.2,1.7,4.7,7.3,INDB
+bathua bhujia,,,90.9,2.3,3.6,7.3,INDB
+cabbage rolls ),(pattagobhi rolls,83.0,142.5,8.2,6.1,9.4,INDB
+dry arbi,sookhi arbi,,134.9,2.1,11.1,9.0,INDB
+masala arbi,,,185.4,3.0,16.2,11.9,INDB
+peas brinjal bhartha,matar baingan bhartha,,84.5,2.1,5.0,6.1,INDB
+okra fingers fry,lady's fingers fry|bhindi sabzi|bhindi sabji|bhindi subji,,110.8,1.8,4.5,9.3,INDB
+beans foogath,,,105.1,2.0,3.3,9.2,INDB
+stuffed bittergourd,bharwa karele,,162.4,1.4,4.7,15.2,INDB
+cauliflower pea and potato bhujia,phoolgobhi matar aur aloo bhujia,,95.7,2.8,8.2,5.5,INDB
+vegetable jalfrezi,,,68.5,1.4,5.4,4.4,INDB
+vegetables stir fry,,,30.8,1.0,3.2,1.5,INDB
+broccoli delight,,,40.7,2.5,2.3,2.5,INDB
+dhansak,,,82.8,3.3,7.3,4.2,INDB
+cauliflower basket,,,90.9,5.2,4.0,5.9,INDB
+stuffed bottle gourd,stuffed ghiya|stuffed lauki,,93.2,5.8,4.4,5.8,INDB
+ducheese potato,,,140.5,3.6,10.9,9.0,INDB
+roast potatoes,,,87.3,1.5,14.5,2.4,INDB
+stuffed baked potatoes,,,100.2,3.8,11.0,4.4,INDB
+potato nests,,,111.6,5.7,11.0,4.8,INDB
+parsley potato,,,119.5,1.5,13.8,6.3,INDB
+fricassee of mushroom,,,106.7,3.7,8.1,6.6,INDB
+cauliflower au gratin,,,145.9,4.5,9.1,10.2,INDB
+vegetable and cheese pie,,,126.9,4.0,8.8,8.3,INDB
+spinach souffle,,,150.2,7.4,6.3,10.5,INDB
+beetroot and egg salad,chukandar aur ande ka salad,,84.9,3.4,3.4,6.5,INDB
+sour cream potato salad,,,121.9,2.9,9.1,8.1,INDB
+tossed green salad,,,49.9,1.3,3.8,3.2,INDB
+spring basket salad,,,160.5,3.4,11.6,11.3,INDB
+cucumber and yogurt salad,kheere aur dahi ka salad,,36.1,2.1,4.7,0.9,INDB
+chicken and tomato towers,,,100.6,6.9,2.4,7.0,INDB
+jellied sunshine fruit salad,,,48.9,5.9,4.2,0.8,INDB
+tomato aspic,,,50.4,6.9,5.0,0.3,INDB
+frozen frosty fruit salad,,233.0,103.5,1.7,15.6,4.2,INDB
+mayonnaise without eggs,,,329.1,2.1,4.0,33.8,INDB
+curd dressing,,,78.8,5.6,8.0,2.9,INDB
+carrot raita,gajar ka raita,,64.8,4.1,7.2,2.2,INDB
+pumpkin raita,kaddu ka raita,,55.6,3.7,6.0,1.9,INDB
+mint and peanut raita,pudinay aur moongfali ka raita,,112.0,7.0,7.3,6.2,INDB
+spinach raita,palak ka raita,,52.8,3.9,5.1,1.9,INDB
+bathua raita,,,54.4,4.1,5.3,1.8,INDB
+pineapple raita,ananas ka raita,,67.7,3.9,8.6,2.0,INDB
+banana raita,kele ka raita,,89.0,4.1,13.5,2.1,INDB
+mango raita,aam ka raita,,67.4,3.9,8.2,2.1,INDB
+guava raita,amarood ka raita,,64.4,4.2,7.3,2.1,INDB
+grapes raita,angoor ka raita,,72.6,4.0,9.7,2.1,INDB
+bottle gourd kheer,ghiya kheer|lauki kheer,,84.1,2.7,10.0,3.9,INDB
+pumpkin kheer,kaddu ki kheer,,86.4,2.8,10.4,3.9,INDB
+apple kheer,seb ki kheer,,81.3,2.1,11.3,3.2,INDB
+vanilla ice cream without egg,,,228.7,2.7,14.2,18.1,INDB
+vanilla ice cream with egg,,,214.9,4.2,11.7,17.0,INDB
+strawberry ice cream,,,215.6,4.2,12.3,17.0,INDB
+chocochip ice cream,,,241.4,4.2,16.8,17.9,INDB
+choconut ice cream,,,274.0,5.0,23.1,18.5,INDB
+pear chocholate sunday,,,183.5,2.1,15.0,13.1,INDB
+chocolate sauce,,,263.2,1.9,43.2,10.4,INDB
+coffee ice cream,,,150.6,3.1,14.1,9.4,INDB
+coffee pear alaska,,,204.0,2.9,19.4,13.2,INDB
+crunchy butterscotch,,,277.3,3.1,19.9,21.0,INDB
+peach melba ice cream,,,200.8,2.1,16.3,14.5,INDB
+vanilla ice cream with apples in hot cherry sauce,,,196.3,1.7,22.8,11.5,INDB
+grape and orange whip,,,57.4,1.4,6.7,2.6,INDB
+honey banana cream,,,125.5,2.8,13.6,6.7,INDB
+raspberry bavarian cream,,,150.1,3.3,17.8,7.9,INDB
+fruit delight,,,107.1,2.1,9.1,7.1,INDB
+creamy chocolate mousse,,,230.5,6.9,9.5,18.2,INDB
+cold lemon souffle,,,169.9,5.9,15.6,9.8,INDB
+cold orange souffle,,,173.2,5.9,16.3,9.8,INDB
+cold pineapple souffle,,,181.2,6.2,16.8,10.4,INDB
+cold vanilla souffle,,,179.5,6.2,16.3,10.3,INDB
+cold chocolate souffle,,,187.5,6.4,17.2,10.9,INDB
+stewed fruit,,,74.3,0.3,18.2,0.3,INDB
+apricot fool,,,240.8,1.5,33.6,11.3,INDB
+pavlova,,,200.6,1.8,21.8,12.3,INDB
+apple crumb pudding,,,220.9,1.5,35.2,8.9,INDB
+steamed cake with chocolate sauce,,,301.9,4.5,29.1,19.0,INDB
+hot lemon souffle,,,155.3,5.3,16.3,7.9,INDB
+chum chum,,312.0,130.1,1.5,28.3,1.9,INDB
+dil bahar,,312.0,130.1,1.5,28.3,1.9,INDB
+rasbhari,,312.0,130.1,1.5,28.3,1.9,INDB
+rajbogh,,315.0,133.7,1.7,28.2,2.3,INDB
+rasgulla,,342.0,118.6,1.4,25.8,1.7,INDB
+rasmalai,,317.0,135.5,1.6,29.2,2.1,INDB
+khoa coconut burfi,,50.0,411.5,10.0,36.5,26.0,INDB
+danedar burfi,,140.0,102.7,3.2,12.3,4.7,INDB
+semolina burfi,suji burfi|rava burfi,47.0,348.7,3.5,47.1,16.9,INDB
+pumpkin coconut burfi,kaddu aur nariyal ki burfi,60.0,186.2,1.8,17.0,12.7,INDB
+khoa ladoo,,45.0,396.0,12.2,34.4,24.1,INDB
+wheat and gram flour ladoo,atta besan ladoo,30.0,501.7,9.4,50.5,29.9,INDB
+semolina ladoo with nuts,suji ladoo with nuts|rava ladoo with nuts,31.0,441.8,5.4,48.0,25.5,INDB
+sesame chickpeas brittle,til aur channe ki chikki,35.0,282.7,8.5,50.5,4.7,INDB
+murmura chikki,,26.0,253.8,2.1,59.6,0.3,INDB
+instant dhokla,,42.0,207.1,7.7,24.1,9.4,INDB
+tomato ginger chutney,tamatar adarak ki chutney,,44.7,1.0,9.1,0.3,INDB
+mint tomato chutney,pudinay aur tamatar ki chutney,,43.7,1.5,8.2,0.4,INDB
+coriander chutney,hare dhaniye ki chutney,,42.9,1.4,8.2,0.4,INDB
+gooseberry chutney,amla chutney,,43.0,1.4,8.8,0.6,INDB
+walnut chutney,akhrot ki chutney,,370.4,9.4,8.9,33.5,INDB
+saunth chutney with ginger,sonth chutney with ginger,,84.2,0.3,20.6,0.1,INDB
+gun powder chutney,,,312.3,21.6,47.6,2.7,INDB
+dessicated coconut chutney,sookhe kase nariyal ki chutney,,346.4,12.9,36.7,15.9,INDB
+curd mint dip,,,76.1,4.8,9.1,2.4,INDB
+curd vegetable dip,,,56.2,3.9,6.0,1.9,INDB
+mayonnaise vegetable dip,,,241.3,3.0,4.8,23.4,INDB
+tomato and cucumber sandwich,tamatar aur kheere ka sandwich,79.0,150.7,4.0,20.5,6.3,INDB
+tomato sandwich,,77.0,189.9,6.3,21.3,9.4,INDB
+french sandwich,,112.0,186.7,6.8,14.8,11.5,INDB
+peanut butter cucumber sandwich,,55.0,243.3,9.0,29.8,10.6,INDB
+mint and peanut sandwich,,49.0,273.6,7.2,31.8,13.9,INDB
+spicy chutney sandwich,,58.0,249.6,8.7,34.0,9.6,INDB
+chicken walnut sandwich,chicken aur akhrot ke sandwich,67.0,285.8,12.6,22.6,16.8,INDB
+rolled sandwich,,22.0,293.1,6.5,34.7,15.3,INDB
+ribbon sandwich,,,239.3,6.3,24.8,13.4,INDB
+checker board sandwich,,37.0,348.4,7.4,25.9,24.7,INDB
+submarine sandwich,,,216.9,6.1,13.6,15.3,INDB
+cheese open sandwich,,55.0,274.1,9.8,28.4,14.2,INDB
+sunset and sunrise open sandwich,,83.0,241.3,8.6,18.9,15.1,INDB
+danish luncheon sandwich,,86.0,193.8,9.0,17.8,10.1,INDB
+chicken and corn open sandwich,,108.0,188.2,8.6,19.2,8.8,INDB
+chocolate sponge cake,,70.0,239.9,9.1,39.5,5.5,INDB
+chocolate swiss roll,,,306.1,6.0,27.0,19.8,INDB
+lemon curd filling,,,225.6,3.4,26.4,12.6,INDB
+jam filling,,,184.6,0.0,46.2,0.0,INDB
+chocolate pastry,,87.0,243.4,7.1,32.2,10.1,INDB
+assorted pastry,,80.0,230.7,6.8,32.0,8.9,INDB
+orange gateau,,80.0,178.0,4.8,27.0,6.0,INDB
+black forest gateau,,66.0,217.8,5.9,30.6,8.6,INDB
+lemon cake,,61.0,373.9,5.3,43.1,20.6,INDB
+dundee cake,,60.0,396.6,7.8,41.4,22.7,INDB
+victorian sandwich cake,,64.0,373.1,5.2,44.7,19.8,INDB
+chocolate eggless cake,,114.0,312.0,6.7,43.4,13.2,INDB
+orange eggless cake,,99.0,355.6,7.2,52.6,13.8,INDB
+chocolate glace icing,,,436.3,3.2,62.4,20.8,INDB
+butter icing,,,500.7,0.2,71.6,25.4,INDB
+chocolate butter icing,,,469.6,3.2,61.7,24.8,INDB
+almond biscuit,badam ke biscuit,19.0,407.7,6.2,52.1,19.7,INDB
+orange biscuit,,61.0,354.8,3.6,62.1,11.0,INDB
+gingerman biscuit,,,357.4,6.3,55.2,12.7,INDB
+coffee drops,,,443.1,7.6,43.1,27.2,INDB
+christmas biscuit,,21.0,406.1,5.7,61.0,15.9,INDB
+christmas wreath biscuit,,22.0,386.0,5.4,58.1,15.0,INDB
+christmas bell biscuit,,21.0,404.8,5.7,60.8,15.8,INDB
+christmas star biscuit,,37.0,392.0,3.5,74.5,10.0,INDB
+christmas tree biscuit,,22.0,385.6,5.4,58.4,15.0,INDB
+chocolate cream shells,,,427.2,5.1,59.3,19.3,INDB
+jelly biscuit,,18.0,404.6,4.2,55.2,19.3,INDB
+cherry and walnut cookies,,,422.6,5.6,59.4,18.8,INDB
+cheese straws,,,382.0,9.8,30.6,24.3,INDB
+butterfly biscuit,,12.0,341.4,10.0,25.3,22.1,INDB
+flan pastry,,52.0,445.8,6.7,47.8,25.0,INDB
+fruit flan,,,261.4,3.3,34.7,12.5,INDB
+orange cream flan,,,280.3,4.7,36.2,13.6,INDB
+fruit puree tart,,56.0,286.5,3.3,30.4,16.8,INDB
+apple banana pie,,,244.0,3.1,32.1,11.4,INDB
+lemon chiffon pie,,,259.3,4.9,27.6,14.5,INDB
+orange chiffon pie,,,207.6,3.9,23.1,11.2,INDB
+cream buns,,83.0,215.7,4.5,14.2,15.8,INDB
+savoury puffs,,138.0,190.8,9.5,10.8,15.2,INDB
+choux swans,,,216.3,4.4,14.9,15.6,INDB
+cream horns,,,408.2,3.4,23.1,33.6,INDB
+savoury cheese horns,,,295.1,5.7,21.4,20.7,INDB
+paneer patties,,101.0,338.6,7.6,22.8,24.0,INDB
+vegetable patties,,116.0,261.9,4.0,21.0,17.7,INDB
+pearl millet infant food,bajra shishu aahaar,,362.4,12.0,62.1,6.6,INDB
+sajina,,,345.3,10.8,66.9,3.0,INDB
+cereal mix,,,120.8,3.3,21.8,2.0,INDB
+pulse mix,,,83.3,3.2,16.0,0.5,INDB
+shishu ahar,,,93.4,2.6,17.4,1.4,INDB
+cereal pulse mix with amylase rice flour,,,151.6,4.3,27.8,2.7,INDB
+banana groundnut paste,banana groundnut puree,,213.2,4.3,36.2,5.5,INDB
+rice dal porridge,chawal dal ki khichdi|chawal dal ki khichri,,383.3,10.8,65.0,8.3,INDB
+lentils and semolina porridge,dal suji porridge|dal suji daliya,,117.3,3.3,23.2,1.1,INDB
+spinach khichri,palak khichri|palak khichdi,,102.2,3.4,17.4,1.9,INDB
+vegetable mix,,,174.2,4.7,36.0,0.9,INDB
+lentils and wheat porridge,dal wheat porridge|dal wheat daliya,,52.5,2.7,8.4,0.9,INDB
+maize porridge,,,89.6,2.1,15.6,1.9,INDB
+spinach peanut burfi,palak aur mungfali ki burfi,,105.4,3.4,13.6,4.4,INDB
+split bengal gram burfi,split bengal gram fudge|channa dal burfi,61.0,287.4,4.6,54.6,7.1,INDB
+chickpea flour cookies,sweet besan rounds|sweet besan cookies,25.0,207.0,4.3,39.6,3.4,INDB
+sesame biscuit,til ke biscuit,15.0,424.0,8.3,53.6,19.3,INDB
+soya chikki,,75.0,423.7,7.2,62.9,15.5,INDB
+besan bathua chilla,besan bathua cheela,30.0,373.8,11.5,40.6,18.6,INDB
+wheat flour and nuts ladoos,atta nuts ladoos,36.0,391.9,9.5,44.3,19.2,INDB
+gram flour and semolina dhokla,besan suji dhokla,99.0,198.9,8.5,25.9,7.1,INDB
+atta dal burfi,,39.0,298.8,6.7,40.6,12.5,INDB
+soya roti,,50.0,284.0,9.2,40.0,9.2,INDB
+poshtik khichdi,poshtik khichri,,93.4,3.0,15.6,1.9,INDB
+namkeen daliya,,,295.1,8.3,49.3,8.0,INDB
+sprouts upma,,,316.2,9.5,45.0,10.4,INDB
+semolina idli,suji idli|rava idli,30.0,206.4,9.3,33.7,3.5,INDB
+poshtik chilla,poshtik cheela,72.0,159.5,4.8,27.5,3.0,INDB
+cauliflower potato canjee,,,16.8,0.6,2.6,0.4,INDB
+creamed spinach,,,96.9,5.2,4.4,6.4,INDB
+mango milkshake with ice cream,aam milkshake ice cream ke saath,,68.4,1.9,9.2,2.8,INDB
+pineapple milkshake with ice cream,ananas milkshake ice cream ke saath,,68.5,1.9,9.3,2.8,INDB
+orange milkshake with ice cream,narangi milkshake ice cream ke saath,,67.8,1.9,9.1,2.7,INDB
+woodapple juice,bel ka sharbat,,34.2,0.6,6.5,0.7,INDB
+sattu drink,,,23.4,0.6,5.2,0.1,INDB
+apple and honey sorbet,seb aur shehad ka sharbat,,121.3,0.2,30.7,0.3,INDB
+thandai,,,101.2,3.6,9.1,5.9,INDB
+cucumber sharbat,kheere ka sharbat,,27.3,0.3,6.6,0.1,INDB
+apple oats chia seed smoothie,,,85.6,3.5,13.1,2.5,INDB
+nannari sharbat,,,88.8,0.0,23.6,0.0,INDB
+semolina milk drink,thari kanji,,44.2,1.0,6.9,1.4,INDB
+saffron milk,kesariya doodh,,102.2,3.2,12.6,4.6,INDB
+black rice kheer,chak-hao kheer,,147.9,4.4,22.9,4.9,INDB
+coconut kheer,nariyal ki kheer,,162.6,3.4,14.4,10.5,INDB
+apple sago payasam,seb aur sabudana ki kheer,,136.5,3.1,14.4,7.7,INDB
+kesari bath,,,244.6,2.4,31.4,12.6,INDB
+putharekulu,,54.0,318.3,3.7,59.6,7.6,INDB
+mango malpua,,393.0,334.6,1.6,12.8,30.7,INDB
+mango vanilla custard,,,147.6,3.4,18.4,7.0,INDB
+kiwi granola pudding,,,281.0,5.6,32.3,15.4,INDB
+oats burfi,,60.0,425.2,8.9,62.5,17.3,INDB
+lotus seed halwa,kamal gattay ka halwa,362.0,370.5,7.8,39.6,20.7,INDB
+amaranth ladoo,rajgira ladoo,44.0,454.1,10.1,51.3,22.7,INDB
+chhena poda,,74.0,344.6,13.7,33.6,17.9,INDB
+sweet couscous dessert,,,196.2,3.8,29.7,7.7,INDB
+sweetened yogurt,shrikhand,,107.2,5.3,16.0,2.9,INDB
+thickened sweetened milk,rabri,,102.8,3.5,10.5,5.3,INDB
+gram flour halwa,besan halwa,149.0,276.8,5.9,25.8,17.3,INDB
+prawn sandwich,,228.0,169.6,10.4,11.9,9.3,INDB
+watercress sandwich,,54.0,229.4,5.2,28.0,11.5,INDB
+fish sandwich,,261.0,150.2,4.7,10.1,10.4,INDB
+kidney bean sandwich with cottage cheese,,240.0,176.6,9.8,18.9,6.8,INDB
+finger millet biscuit,ragi biscuit,75.0,458.6,4.0,52.7,25.8,INDB
+buttermilk biscuit,,128.0,322.5,5.8,34.9,17.5,INDB
+lemon cookies,,157.0,394.5,5.6,42.2,23.0,INDB
+sweet potato biscuit,shakarkand ke biscuit,151.0,296.4,5.1,38.1,13.3,INDB
+raspberry shortbread cookies,,37.0,441.1,3.0,61.2,21.3,INDB
+pumpkin cookies,,85.0,218.4,2.5,44.7,3.9,INDB
+greenpea cookies,,76.0,159.4,6.5,23.1,4.2,INDB
+cardamom cookies,elaichi cookies,219.0,400.5,5.1,54.0,19.1,INDB
+hazelnut cookies,,86.0,493.3,6.2,39.4,35.0,INDB
+milk cookies,,125.0,459.4,10.5,48.4,25.0,INDB
+cranberry cookies,,186.0,272.5,3.9,36.4,12.7,INDB
+olive biscuit,,47.0,438.3,3.2,55.0,23.7,INDB
+tutti fruitti biscuit,,109.0,420.8,5.2,53.1,17.9,INDB
+peach blueberry preserves,,,177.4,0.5,45.8,0.2,INDB
+pear preserves,naashpati ka murabba,,101.2,0.3,25.7,0.2,INDB
+starfruit preserves,,,128.9,0.2,33.6,0.1,INDB
+gooseberry pickle,amla ka achaar,,278.6,1.5,7.6,27.6,INDB
+lotus stem pickle,kamal kakdi ka achar,,102.7,1.4,20.1,1.6,INDB
+date pickle,khajoor ka achaar,,182.3,1.7,34.7,4.2,INDB
+fermented bamboo shoot pickle,mesu pickle,,59.8,1.6,1.7,5.6,INDB
+sweet peach pickle,aadoo ka achaar,,144.6,0.5,37.0,0.2,INDB
+pickled mustard greens,,,13.1,1.5,1.1,0.2,INDB
+small onion pickle,,,16.9,1.6,2.8,0.6,INDB
+green tomato pickle,haray tamatar ka achaar,,193.3,1.2,2.9,19.7,INDB
+pickled cabbage,,,13.7,0.4,2.6,0.1,INDB
+mango murabba candy,,,293.3,0.3,77.3,0.1,INDB
+afghani chicken,,,151.5,15.7,1.9,9.1,INDB
+hariyali fish tikka,,179.0,150.2,14.0,2.2,9.4,INDB
+chicken manchurian,,,142.3,9.5,6.1,12.0,INDB
+handi chicken,,,166.0,12.3,1.5,12.5,INDB
+lemon chicken,,,169.8,20.2,0.6,9.7,INDB
+lemon butter fish,,200.0,160.2,16.4,0.8,10.3,INDB
+baked eggs in tomato sauce,,,80.0,4.9,3.8,5.2,INDB
+egg in a pepper,,582.0,128.8,12.6,0.2,8.7,INDB
+spinach mushroom scrambled egg,palak mushroom bhurji,,158.8,13.3,0.6,11.5,INDB
+corn omelette,corn omlet,194.0,166.9,11.4,1.6,12.9,INDB
+cajun chicken,,,184.9,12.7,1.9,14.0,INDB
+paaner do pyaza,,,127.7,4.2,3.4,10.9,INDB
+cabbage manchurian,pattagobhi manchurian,,224.3,0.6,4.8,22.5,INDB
+gobi 65,,,278.3,0.6,3.6,29.1,INDB
+paneer lababdar,,,105.5,4.0,3.4,8.5,INDB
+roasted cauliflower steak,,,78.7,2.0,2.0,6.7,INDB
+sauteed radishes with green beans,,,94.3,2.4,6.0,6.6,INDB
+garlic chutney chutney,garlic poondu chutney|lahasun ki chutney,,255.5,3.3,20.4,17.6,INDB
+schezwan chutney,,,205.2,3.3,10.8,17.7,INDB
+onion chutney,pyaaz ki chutney chutney|pyaaz ki vengaya chutney,,143.9,3.0,13.5,8.4,INDB
+dates chutney,khajoor ki chutney,,103.6,1.1,21.7,1.1,INDB
+chicken salad,,,338.2,15.3,1.3,30.3,INDB
+macaroni salad,,,262.2,5.0,21.6,17.8,INDB
+cabbage raita,pattagobhi raita,,84.8,3.2,5.2,5.8,INDB
+pomegranate raita,anaar ka raita,,72.6,4.0,7.2,3.2,INDB
+onion raita,pyaaz ka raita,,71.6,4.9,7.9,2.4,INDB
+green chilli raita,hari mirch ka raita,,77.1,5.6,7.7,2.9,INDB
+kale salad,,,177.7,4.9,5.0,15.3,INDB
+spinach and paneer souffle,,,186.2,7.6,9.6,13.5,INDB
+masala souffle,,,123.5,6.4,8.0,7.4,INDB
+chicken and cheese souffle,,,182.4,9.1,3.5,14.7,INDB
+tamarind chutney,chintapandu pachadi chutney|chintapandu puli chutney,,109.1,0.9,25.1,0.5,INDB
+pav bhaji masala,,,230.5,9.1,29.1,11.0,INDB
+green chutney,,,79.4,5.4,10.0,1.6,INDB
+sago khitchdi,sago khichri|sabudana khitchdi|sabudana khichri,,187.2,2.7,22.4,10.1,INDB
+gram flour chilla,gram flour cheela|besan chilla|besan cheela,52.0,135.9,7.8,21.0,2.9,INDB
+vegetable namkeen jave,,,112.2,2.9,19.0,2.5,INDB
+khakhra,,76.0,178.5,4.8,27.7,5.3,INDB
+moong bean dosa,pesarattu,27.0,286.0,12.3,31.9,11.7,INDB
+methi thepla,,36.0,346.2,9.0,41.3,15.9,INDB
+rice puttu,ari puttu,,82.0,1.3,11.8,3.1,INDB
+buckwheat pancake,khura,104.0,263.3,2.9,27.3,16.4,INDB
+quinoa khichdi,quinoa khichri,,64.0,3.2,8.8,1.6,INDB
+khakhra chaat,,,358.7,4.5,16.6,30.6,INDB
+pav bhaji,,,96.5,2.7,12.0,4.3,INDB
+semolina dhokla,suji dhokla|rava dhokla,,194.9,5.4,30.9,5.2,INDB
+wheat cake,,67.0,314.6,4.8,41.1,15.0,INDB
+mango cheesecake,,174.0,152.5,2.4,20.1,7.3,INDB
+carrot cake,gajar ka cake,100.0,255.6,5.6,36.0,10.3,INDB
+semolina cake,suji cake|rava cake,59.0,374.1,6.6,31.3,25.2,INDB
+finger millet cake,ragi cake,99.0,279.5,4.0,38.9,12.3,INDB
+honey cake,,164.0,333.6,3.1,49.0,14.7,INDB
+almond cardamom cake,badam elaichi cake,68.0,356.3,7.2,34.5,21.4,INDB
+tutti frutti cake,,,347.7,4.5,52.9,12.7,INDB
+ham and bean soup,,,96.0,10.6,4.2,4.2,INDB
+whey soup,,,68.9,3.5,6.3,3.3,INDB
+bottle gourd soup,ghiya soup|lauki soup,,23.0,0.5,1.2,1.8,INDB
+baked potato soup,,,147.1,5.7,5.9,11.2,INDB
+pumpkin soup,,,40.0,0.5,2.1,3.2,INDB
+sweet corn soup,,,32.2,1.0,3.6,1.6,INDB
+paneer soup,,,47.9,3.2,2.4,2.8,INDB
+curried cauliflower soup,,,37.3,6.7,3.1,9.8,INDB
+millet soup,,,56.0,11.3,8.2,12.6,INDB
+lemon coriander soup,,,108.1,2.3,10.3,6.3,INDB
+garlic soup,,,194.9,2.4,7.0,17.6,INDB
+dal makhani,,,74.0,3.3,8.0,3.1,INDB
+dalma,,,118.9,4.9,15.0,4.6,INDB
+split bengal gram dal,channa dal,,99.7,4.2,10.0,4.6,INDB
+horsegram dal,kulthi dal,,55.6,2.9,8.2,1.1,INDB
+panchmel dal,,,111.2,4.6,10.7,5.4,INDB
+dal dhokli,,,68.7,3.0,8.5,2.5,INDB
+gujarati handvo,,,207.1,8.2,31.9,4.8,INDB
+jowar dosa,,33.0,294.3,8.5,40.5,10.3,INDB
+soya seekh kebab,,57.0,115.0,5.4,10.0,5.9,INDB
+classic seasoned black beans,,,28.8,8.0,7.7,8.3,INDB
+maa chaane ki dal,,,344.7,19.8,43.1,9.5,INDB
+garlic chickpea soup,lahasun aur chane ka shoraba,,89.5,4.4,13.9,2.0,INDB
+white sauce,,,115.2,3.3,6.6,8.4,INDB
+cheese sauce,,,194.8,7.7,7.1,15.1,INDB
+egg sauce,,,146.9,6.0,5.9,11.1,INDB
+mushroom sauce,,,137.6,3.4,7.3,10.5,INDB
+mustard sauce,,,158.6,4.0,8.3,12.2,INDB
+brown sauce,,,109.2,11.9,5.4,23.7,INDB
+classic italian pasta,,,42.1,0.6,4.4,2.5,INDB
+pasta spinach sauce,,,85.5,1.8,1.8,7.9,INDB
+pasta cheese sauce,,,149.3,4.3,9.0,10.8,INDB
+low calorie quick mayonnaise,,,242.9,1.4,4.7,24.4,INDB
+curd dip,,,80.0,5.0,7.9,3.4,INDB
+short crust pastry,,,422.1,6.1,44.7,24.0,INDB
+choux pastry,,,222.4,5.6,16.2,15.0,INDB
+flaky pastry,,,443.9,4.7,33.6,32.0,INDB
+sponge cake,,,253.8,9.2,44.6,4.7,INDB
+glace icing,,,323.5,0.0,86.3,0.0,INDB
+royal icing,,,332.6,1.7,86.5,0.0,INDB
+american frosting,,,257.6,1.1,67.5,0.0,INDB
+gum icing,,,223.1,5.9,53.2,0.0,INDB
+channa murmura premix,,,339.1,10.6,72.6,3.3,INDB
+cracked wheat and green gram dal premix,dalia moong dal premix,,362.2,15.9,64.7,5.1,INDB
+rice flakes and roasted channa,,,333.4,10.6,71.9,2.9,INDB
+spinach soup in milk,,,56.7,2.9,4.0,3.2,INDB
+vegetable soup,,,55.2,2.2,7.6,1.6,INDB
+mashed banana with milk,,,95.4,2.5,14.6,3.0,INDB
+poha with curd,poha aur dahi,,173.3,6.0,26.7,4.7,INDB
+potato with curd,,,73.2,3.2,12.0,1.3,INDB
+sweet wheat porridge,sweet dalia,,140.7,5.1,23.8,2.8,INDB
+vegetable khichdi,vegetable khichri,,143.2,5.6,19.6,4.5,INDB
+moong dal mixture,,,158.8,4.6,33.9,1.0,INDB
+cracked wheat khichri,cracked wheat khichdi|dalia khichri|dalia khichdi,,167.5,7.6,22.3,5.5,INDB
+stewed apple,,,91.9,0.2,22.5,0.4,INDB
+lemon squash,nimbu ka squash,,184.6,0.2,48.9,0.1,INDB
+orange squash,santre ka squash,,193.3,0.2,50.9,0.0,INDB
+lichi squash,,,198.3,0.3,52.0,0.1,INDB
+mango squash,aam ka squash,,194.7,0.2,51.0,0.2,INDB
+pineapple squash,ananas ka squash,,195.0,0.2,51.3,0.0,INDB
+lemon and ginger squash,nimbu aur adrak ka squash,,170.3,0.5,44.1,0.2,INDB
+apple jam,seb ka murabba,,188.8,0.1,48.6,0.3,INDB
+plum jam,aloo bukhara jam,,178.9,0.3,46.2,0.2,INDB
+pineapple jam,,,149.2,0.3,38.3,0.2,INDB
+guava jelly,amrood ki jelly,,115.7,1.1,28.2,0.2,INDB
+orange marmalade,santray ka murabba,,104.2,0.7,25.9,0.1,INDB
+carrot murabba,gajar ka murabba,,175.2,0.3,45.6,0.2,INDB
+gooseberry marmalade,amla murabba,,123.2,0.1,32.3,0.0,INDB
+ginger candy,adrak ki candy,,195.7,0.7,50.4,0.3,INDB
+mixed vegetable pickle,sabziyoon ka achaar,,211.2,1.9,7.5,19.7,INDB
+sweet lemon pickle,neembu ka meetha achaar,,69.5,1.2,16.9,0.2,INDB
+plum chutney,aloo bukhara ki chutney,,177.1,0.5,45.0,0.3,INDB
+raw mango chutney,kachhe aam ki chutney|kachhe kairi ki chutney,,193.1,0.5,49.9,0.2,INDB
+tomato sauce,,,34.3,0.8,7.2,0.3,INDB
+tomato puree,,,20.6,0.8,3.7,0.2,INDB
+garam masala,,,254.2,9.9,26.2,11.0,INDB
+chat masala,,,222.6,8.2,23.9,9.9,INDB
+kashmiri masala,,,389.0,8.3,23.2,31.0,INDB
+rasam powder,rasam masala,,268.0,12.0,25.2,11.8,INDB
+sambar powder,sambar masala,,297.5,12.5,23.4,15.6,INDB
+barbeque sauce,,,121.9,1.0,20.5,4.5,INDB
+bread sauce,,,111.0,3.5,8.7,7.1,INDB
+green chilli sauce,,,46.1,1.2,7.4,0.3,INDB
+home made plain noodles,,,238.8,6.2,44.5,3.6,INDB
+dal moong,,,43.7,2.2,4.9,1.6,INDB
+onion tomato baghar,pyaaz tamatar ka tadka,,137.5,1.3,6.2,12.0,INDB
+hot cherry sauce,,,252.7,0.1,67.9,0.1,INDB
+apple jelly,seb ki jelly,,152.1,0.1,39.4,0.2,INDB
+marmalade,murabba,,143.8,0.2,37.6,0.0,INDB
+plum squash,aloo bukhara squash,,211.2,0.2,55.5,0.1,INDB
+lemon green chilli pickle,nimboo aur hari mirch ka achaar,,14.1,0.9,2.1,0.2,INDB
+brinjal pickle,baingan ka achaar,,139.0,2.2,4.2,13.0,INDB
+sweet and sour tomato pickle,khatta meetha tamatar ka achaar,,60.9,1.3,6.6,3.2,INDB
+jhatpat achar with carrot,jhatpat achaar gajar ke saath,,91.2,2.0,6.3,6.5,INDB
+tomato chutney,tamatar ki chutney,,176.1,1.0,31.8,6.0,INDB
+tomato ketchup,,,33.1,0.9,6.5,0.3,INDB
+bengal 5 spice blend,panch phoran,,289.8,18.3,20.0,22.2,INDB

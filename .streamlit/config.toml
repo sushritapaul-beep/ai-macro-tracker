@@ -1,0 +1,22 @@
+# App look & feel. Light/dark follow your system; switch in the ⋮ menu → Settings.
+[theme]
+baseRadius = "large"
+showWidgetBorder = true
+headingFontWeights = [700, 650, 600]
+
+[theme.light]
+primaryColor = "#c2410c"            # saffron (buttons, focus)
+backgroundColor = "#fffaf5"
+secondaryBackgroundColor = "#fbeee2"
+textColor = "#2b2118"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894"]
+
+[theme.dark]
+primaryColor = "#f97316"
+backgroundColor = "#15120f"
+secondaryBackgroundColor = "#241d18"
+textColor = "#f3ece6"
+chartCategoricalColors = ["#338ced", "#e76624", "#00a888"]
+
+[server]
+address = "localhost"               # only reachable from this laptop
